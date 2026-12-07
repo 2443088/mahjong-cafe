@@ -15,7 +15,7 @@
 
 Tidak perlu instalasi apa pun untuk mencoba game ini. Buka tautan berikut melalui browser di PC/Laptop maupun Smartphone (mode *landscape*):
 
-👉 **Mainkan di Vercel:** **[https://\<URL-VERCEL\>.vercel.app](https://<URL-VERCEL>.vercel.app)**
+👉 **Mainkan di Vercel:** **[https://mahjong-cafe-ten.vercel.app](https://mahjong-cafe-ten.vercel.app)**
 
 ---
 
